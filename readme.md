@@ -714,143 +714,6 @@ Estes pontos ainda precisam de decisão ou de teste antes de o modelo ir para pr
 ##
 #
 
-Pedro Smith PM
-
-Quero aproveitar este momento para expressar minha gratidão pela sua atuação em nossa equipe. Na minha visão sua liderança tem sido fundamental para o sucesso da nossa squad e para o desenvolvimento de cada um de nós.
-
-A forma como você se comunica, orienta e motiva a equipe faz toda a diferença. Sua capacidade de resolver problemas e manter todos alinhados é inspiradora. Agradeço por sempre estar disponível para ouvir nossas ideias e preocupações, criando um ambiente colaborativo e positivo.
-
-Estou muito feliz em trabalhar sob sua liderança!
-
-Muito obrigado por tudo!
-
-
-
-Gui TCL
-
-Quero aproveitar este momento para expressar minha gratidão pela sua atuação como nosso tech lead. Na minha visão a sua liderança é exemplar e seu vasto conhecimento técnico têm sido fundamentais para o meu crescimento e sucesso do nosso time.
-
-Na minha opinião, a forma como você aborda cada desafio com criatividade e determinação é verdadeiramente inspiradora. Sua capacidade de transformar problemas complexos em soluções simples e eficazes demonstra não apenas sua expertise, mas também seu comprometimento com a excelência. 
-
-Além disso, tudo que tenho presenciado sobre as suas habilidades em orientar e motivar a equipe é admirável. Você sempre encontra tempo para compartilhar seu conhecimento, responder às nossas dúvidas e oferecer feedback construtivo, criando um ambiente onde todos se sentem encorajados a aprender e crescer. Sua dedicação em cultivar um espírito de colaboração e camaradagem entre nós é algo que acredito que todos valorizam imensamente.
-
-Agradeço sinceramente por você ser um líder tão acessível e por sempre estar disposto a ouvir nossas ideias. A sua visão clara e paixão pelo que faz nos inspira a dar o nosso melhor todos os dias.
-
-Estou muito feliz em continuar aprendendo e tendo uma evolução contínua sob sua liderança!
-
-Muito obrigado por tudo!
- 
-
-
-Pet SME
-
-
-Quero expressar a minha gratidão pela sua atuação como nosso SME. Na minha visão, desde que você se juntou à nossa squad, tem sido evidente o impacto positivo que sua experiência e conhecimento estão trazendo para nossa equipe.
-
-Sua capacidade de compartilhar insights valiosos e esclarecer pontos complexos tem feito toda a diferença no nosso trabalho diário. A maneira como você se envolve com todos os membros da equipe, sempre disposto a ajudar e esclarecer dúvidas, cria um ambiente colaborativo e acolhedor que todos nós apreciamos.
-
-Além disso, suas sugestões e orientações têm nos guiado em direção a soluções mais eficientes e inovadoras. É inspirador ver como você se dedica a garantir que todos nós estejamos alinhados e bem informados, elevando o nível do nosso trabalho.
-
-Agradeço por sua disposição em compartilhar seu conhecimento e por ser uma fonte de motivação para todos nós. Estou muito feliz em continuar aprendendo com você e sempre com foco em alcançar grandes resultados juntos!
-
-Muito obrigado por tudo!
-
-Raul CX
-
-Quero expressar a minha gratidão pela sua atuação como nosso CX. Na minha visão as suas contribuições têm sido fundamentais para o sucesso da nossa squad e para a melhoria contínua dos nossos produtos e serviços.
-
-A forma como você se empenha em entender as necessidades dos nossos clientes e traz essas informações para a equipe é admirável. Sua capacidade de traduzir feedbacks em ações concretas nos ajuda a criar experiências mais significativas e valiosas para nossos usuários.
-
-Além disso, a maneira como você incentiva todos a pensar no cliente em cada etapa do processo é inspiradora e nos motiva a sempre buscar a excelência.
-
-Agradeço por você estar sempre disposto a ouvir nossas ideias e por compartilhar seu conhecimento com todos nós. Estou feliz em trabalharmos juntos e sempre com foco em aprimorar cada vez mais a experiência do cliente!
-
-
-Pedro Simas Eng. Backend
-
-Quero expressar a minha gratidão pela sua atuação junto ao nosso time. Seu vasto conhecimento em infraestrutura tem sido um verdadeiro diferencial para o nosso time e tem contribuído significativamente para o sucesso dos nossos projetos.
-
-Sua capacidade e entendimento para resolver problemas complexos dos nossos ambientes melhora muito a performance de atuações de todos do time.
-
-Além disso, sua disposição em compartilhar suas experiências e ensinar os demais membros da equipe é algo que na minha visão, todos do time aprecia imensamente. Sua paciência em esclarecer dúvidas e seu olhar atento aos detalhes ajudam a criar um ambiente colaborativo onde todos se sentem valorizados e motivados a aprender.
-
-Agradeço por sua dedicação e por sempre estar pronto para ajudar. Estou muito feliz em estarmos trabalhando juntos e sempre buscando alcançar resultados melhores a cada nova atuação!
-
-Muito obrigado por tudo!
-
-Bruno Eng. Backend
-
-Quero agradecer de coração pelas suas atuações ao nosso time. Sua dedicação em aprender e ajudar os colegas faz toda a diferença.
-
-É incrível ver como você sempre está disposto a compartilhar seu conhecimento e esclarecer dúvidas. Isso na minha visão cria um ambiente de trabalho muito mais colaborativo e produtivo.
-
-Obrigado por estar sempre ao nosso lado e por contribuir com o nosso time. Estou muito feliz em estarmos trabalhando juntos e sempre com foco na evolução contínua.
-
-Muito obrigado por tudo!
-
-Nath Eng. Frontend 
-
-Quero aproveitar este momento para expressar minha gratidão pela sua contribuição ao nosso time. Já temos trabalhado juntos há algum tempo, e na minha visão a sua presença é verdadeiramente valiosa não só para mim, como para todo o time.
-
-Sua disposição em ajudar e colaborar é admirável. Você sempre traz um olhar novo e criativo para os desafios que enfrentamos, e suas ideias têm sido fundamentais para o sucesso dos nossos projetos. É inspirador ver como você se dedica a aprender e crescer na sua área de atuação, e isso impacta positivamente todo o time.
-
-Além disso, suas atitudes positivas e seu espírito de equipe tornam o ambiente de trabalho muito mais agradável. Você tem o talento de motivar os colegas ao seu redor, e na minha visão, isso é algo precioso.
-
-Agradeço sinceramente por estar sempre ao nosso lado, apoiando e contribuindo com seu conhecimento. Estou muito feliz em continuarmos evoluindo juntos!
-
-Muito obrigado por tudo!
-
-Kai  Estag. PM
-
-Quero dedicar um momento para agradecer pela sua contribuição ao nosso time. Sua disposição em ajudar e colaborar tem sido fundamental para o nosso sucesso.
-
-É admirável ver como você demonstra tanta proatividade e comprometimento em entender as necessidades do time e dos nossos projetos. Seu olhar atento e suas ideias sempre acrescentam valor às nossas discussões.
-
-Agradeço por estar sempre pronta para apoiar os colegas, esclarecer dúvidas e buscar soluções. Sua atitude positiva e sua vontade de aprender são inspiradoras, e tenho certeza de que você está construindo uma base sólida para uma carreira brilhante.
-
-Estou muito feliz de trabalharmos no mesmo time! 
-
-Muito obrigado por tudo!
-
-
-Lucas Eng. Backend 
-
-Quero aproveitar este momento para expressar meu agradecimento pela sua contribuição ao nosso time. Apesar de ainda termos tido pouco contato, sempre que preciso de sua ajuda você está sempre disposto a ajudar. Na minha visão o seu comprometimento e a vontade de colaborar são notáveis e contribuem para um ambiente de trabalho mais produtivo e positivo. Estou feliz em como as suas atuações estão enriquecendo nossos projetos.
-
-Muito obrigado por tudo!
-
-
-Elen Eng. Frontend
-
-Quero tirar um momento para agradecer pela sua contribuição ao nosso time, mesmo com o pouco tempo que estamos trabalhando juntos, é sempre bom ter novas pessoas na equipe, e sua presença faz diferença.
-
-Seu talento e habilidades estão agregando muito ao nosso trabalho.
-
-Agradeço por estar conosco e espero que possamos continuar construindo um ótimo trabalho em equipe!
-
-Muito obrigado por tudo!
-
-Jon Eng. Backend 
-
-Quero agradecer pelas suas contribuições para mim e ao nosso time. Quero expressar minha gratidão pela sua disposição em ajudar o time. Sua experiência e apoio têm sido fundamentais para o nosso sucesso, e é ótimo saber que podemos contar com você em todos os momentos. 
-
-Agradeço por compartilhar seu conhecimento e por estar sempre pronto para colaborar. Sua contribuição faz uma grande diferença na nossa squad!
-Muito obrigado por tudo!
-
-
-
-
-
-
-Allan Eng. Frontend 
-
-Quero aproveitar este momento para expressar minha gratidão pelas suas contribuições, tanto para mim quanto para o nosso time. Com todo o tempo que trabalhamos juntos, é sempre inspirador ver sua proatividade e disposição em ajudar o time.
-
-Na minha visão, sua habilidade em encontrar soluções e oferecer suporte sempre que necessário faz uma grande diferença no nosso trabalho. Agradeço por compartilhar seu conhecimento e por estar sempre pronto para colaborar, tornando nosso ambiente mais produtivo e positivo.
-
-Estou muito feliz em estar nessa jornada ao seu lado e enfrentar novos desafios juntos!
-
-Muito obrigado por tudo!
 
 prompt PDI
 preciso elaborar um PDI para area de desenvolvimento de software, esse deve incluir processos de automações no próprio desenvolvimento de software com uso de io, como implementações de feature com uso de agentes, incluindo os fluxo de teste unitários e e2e, consegue segerir um roadmap com base nesses reguisitos do PDI e também um pdi com base no SWOT?
@@ -870,3 +733,586 @@ Roadmap Técnico: Dividido por trimestres (Q1 a Q4), com marcos de aprendizado e
 Análise SWOT Pessoal: Crie uma matriz SWOT hipotética para um desenvolvedor de software que busca essa especialização e, com base nela, gere ações práticas para o PDI (ex: como usar as Forças para mitigar as Ameaças do mercado).
 
 Formate a saída com tabelas, cronogramas claros e sugestões de ferramentas específicas."
+
+#
+#
+#
+#
+#
+#
+
+### PDI
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDI AI Software Engineer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: formulário de PDI em duas partes (Diagnóstico / Plano), faixa de cabeçalho cheia, painéis com títulos e "campos" preenchidos em tom azul-acinzentado como no template original */
+:root{
+  --bg:#f1f0f7; --paper:#ffffff; --ink:#1d1930; --muted:#5b5672; --line:#dcd8ea;
+  --field:#e8ebf5; --field-ink:#232046;
+  --violet:#7420d4; --teal:#0d8f87; --pink:#cf1673; --orange:#d9650a; --navy:#1f2a5c;
+  --on-accent:#ffffff;
+  --f-display:"Lexend", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Nunito Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#13111b; --paper:#1c1928; --ink:#ebe8f5; --muted:#a6a1bb; --line:#332f48;
+  --field:#262338; --field-ink:#e4e1f3;
+  --violet:#9b5cf2; --teal:#2fbfb4; --pink:#ff5aa3; --orange:#ff9b45; --navy:#c3c0ff;
+  --on-accent:#ffffff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13111b; --paper:#1c1928; --ink:#ebe8f5; --muted:#a6a1bb; --line:#332f48;
+  --field:#262338; --field-ink:#e4e1f3;
+  --violet:#9b5cf2; --teal:#2fbfb4; --pink:#ff5aa3; --orange:#ff9b45; --navy:#c3c0ff;
+  --on-accent:#ffffff; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;
+  padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.25}
+p{margin:0}
+ul{margin:0;padding-left:1.15em}
+li+li{margin-top:4px}
+.muted{color:var(--muted)}
+.hint{font-style:italic;color:var(--muted);font-size:13.5px}
+
+.band{background:var(--violet);color:var(--on-accent);border-radius:14px;padding:22px 26px;display:flex;flex-direction:column;gap:14px}
+.band h1{font-size:clamp(22px,3.2vw,32px);font-weight:700}
+.band .sub{font-size:16px;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13.5px}
+.meta span b{font-weight:700;letter-spacing:.02em}
+
+.pagebreak{display:flex;align-items:center;gap:14px;margin-top:8px}
+.pagebreak .tag{font-family:var(--f-display);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--violet);white-space:nowrap}
+.pagebreak .rule{flex:1;height:1px;background:var(--line)}
+.pagebreak h2{font-size:20px;color:var(--navy);white-space:nowrap}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.col{display:flex;flex-direction:column;gap:22px;min-width:0}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel > h3{font-size:16.5px;color:var(--navy)}
+.panel > h3.warn{color:var(--orange)}
+.panel-head{background:var(--teal);color:var(--on-accent);margin:-20px -22px 4px;padding:12px 22px;border-radius:11px 11px 0 0;font-size:17px}
+.panel-head.alt{background:var(--violet)}
+.field{background:var(--field);color:var(--field-ink);border-radius:6px;padding:12px 14px}
+.fields{display:flex;flex-direction:column;gap:8px}
+.big{font-size:16px;font-weight:600}
+
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.box{flex:none;width:18px;height:18px;border:2px solid var(--muted);border-radius:3px;margin-top:2px;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--on-accent)}
+.check.on .box{background:var(--violet);border-color:var(--violet)}
+.check.on{font-weight:700}
+
+.skills2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.skills2 h4{font-size:14px;margin-bottom:6px;color:var(--navy)}
+.skills2 h4.warn{color:var(--orange)}
+
+.split{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pct{border-radius:10px;padding:12px 14px;color:var(--on-accent);display:flex;flex-direction:column;gap:2px}
+.pct .n{font-family:var(--f-display);font-weight:700;font-size:30px;line-height:1}
+.pct .l{font-weight:700;font-size:14px}
+.pct .h{font-size:12.5px;opacity:.95}
+.p70{background:var(--violet)} .p20{background:var(--pink)} .p10{background:var(--orange)}
+
+.anchor{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.anchor .field{display:flex;flex-direction:column;gap:4px;font-size:13.5px}
+.anchor .field b{font-family:var(--f-display);font-weight:600;font-size:13px}
+
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.q{padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.q h4{font-size:15px;display:flex;align-items:baseline;gap:8px}
+.q h4 .k{font-family:var(--f-mono);font-size:12px;padding:1px 7px;border-radius:4px;color:var(--on-accent)}
+.q ul{font-size:14px}
+.qS{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.qW{border-bottom:1px solid var(--line)}
+.qO{border-right:1px solid var(--line)}
+.qS .k{background:var(--teal)} .qW .k{background:var(--orange)} .qO .k{background:var(--violet)} .qT .k{background:var(--pink)}
+.axis{display:flex;justify-content:space-between;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:0 4px}
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:680px}
+th{font-family:var(--f-display);font-weight:600;text-align:left;color:var(--navy);padding:10px 12px;border-bottom:2px solid var(--line);font-size:13.5px;background:var(--paper)}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.date{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+.chip{display:inline-block;font-family:var(--f-mono);font-size:11.5px;padding:1px 7px;border-radius:4px;color:#ffffff;white-space:nowrap}
+.c-fo{background:#0d8f87} .c-fa{background:#1f2a5c} .c-do{background:#7420d4} .c-da{background:#cf1673}
+.qtag{font-family:var(--f-mono);font-size:12px;font-weight:500;color:var(--violet);white-space:nowrap}
+
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.qcard{background:var(--paper);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.qcard header{padding:12px 16px;color:var(--on-accent);display:flex;flex-direction:column;gap:2px}
+.qcard header .qq{font-family:var(--f-display);font-weight:700;font-size:22px;line-height:1}
+.qcard header .per{font-size:12.5px;opacity:.95}
+.qcard header .th{font-family:var(--f-display);font-weight:600;font-size:15px;margin-top:4px}
+.qcard .body{padding:14px 16px;display:flex;flex-direction:column;gap:12px;font-size:14px}
+.qcard h5{font-family:var(--f-display);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.sk{display:flex;flex-direction:column;gap:4px}
+.sk span{background:var(--field);color:var(--field-ink);border-radius:5px;padding:4px 8px;font-size:13px}
+.proj{border-left:3px solid currentColor;padding-left:10px}
+.q1 header{background:var(--teal)} .q2 header{background:var(--violet)} .q3 header{background:var(--pink)} .q4 header{background:var(--orange)}
+.q1 .proj{color:var(--teal)} .q2 .proj{color:var(--violet)} .q3 .proj{color:var(--pink)} .q4 .proj{color:var(--orange)}
+.proj p,.proj b{color:var(--ink)}
+.exit{font-size:13px;background:var(--field);color:var(--field-ink);border-radius:6px;padding:8px 10px}
+
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.step{background:var(--field);color:var(--field-ink);border-radius:8px;padding:8px 10px;font-size:13px;flex:1 1 120px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.step b{font-family:var(--f-display);font-weight:600;font-size:13px}
+.step.human{background:transparent;border:2px dashed var(--violet)}
+.step.rule{background:transparent;border:2px solid var(--teal)}
+.arrow{align-self:center;color:var(--muted);font-weight:700}
+.loopnote{font-size:13px;color:var(--muted)}
+.loopnote code{font-family:var(--f-mono);font-size:12.5px}
+.kv{display:grid;grid-template-columns:130px 1fr;gap:6px 14px;font-size:14px}
+.kv dt{font-weight:700;color:var(--navy)}
+.kv dd{margin:0;min-width:0}
+.sub4{font-size:14px;color:var(--muted)}
+
+.learn{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.learn .full{grid-column:1 / -1}
+.learn h4{font-size:15px;font-weight:600}
+.learn h4 .pc{font-family:var(--f-display);font-weight:700}
+.learn .l10 .pc{color:var(--orange)} .learn .l20 .pc{color:var(--pink)} .learn .l70 .pc{color:var(--violet)}
+
+.dotted{border:2px dotted var(--line);border-radius:12px;padding:16px 18px;font-style:italic;color:var(--muted);font-size:14.5px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:var(--field);color:var(--field-ink);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.kpi .v{font-family:var(--f-display);font-weight:700;font-size:22px;color:var(--violet);font-variant-numeric:tabular-nums}
+.kpi .d{font-size:13px}
+.foot{font-size:12.5px;color:var(--muted)}
+
+@media (max-width:980px){
+  .timeline{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .anchor{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .grid2,.learn,.skills2,.checks{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .swot{grid-template-columns:1fr}
+  .qS,.qO{border-right:none}
+  .qO{border-bottom:1px solid var(--line)}
+  .split{grid-template-columns:1fr}
+  .kv{grid-template-columns:1fr}
+  .pagebreak h2{white-space:normal}
+  .arrow{display:none}
+}
+</style>
+</head>
+<body>
+<style>
+.lv{display:inline-flex;gap:3px;vertical-align:middle}
+.lv i{width:14px;height:8px;border-radius:3px;background:var(--line);display:block}
+.lv i.on{background:var(--violet)}
+.lv i.goal{background:var(--teal)}
+.lvtxt{font-family:var(--f-mono);font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.legend-lv{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted)}
+.legend-lv b{color:var(--ink)}
+.secondary{border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.secondary h4{font-size:14px;color:var(--muted)}
+.minikpis{display:flex;flex-wrap:wrap;gap:8px}
+.minikpis span{background:var(--field);color:var(--field-ink);border-radius:6px;padding:6px 10px;font-size:13px}
+.minikpis b{font-family:var(--f-display);color:var(--teal)}
+</style>
+
+<div class="wrap">
+
+<header class="band">
+  <h1>Plano de Desenvolvimento Individual (PDI)</h1>
+  <p class="sub">Transição para AI Software Engineer / Automation Expert</p>
+  <div class="meta">
+    <span><b>Colaborador:</b> (preencher)</span>
+    <span><b>Ciclo:</b> jan/2027 a dez/2027 (4 ciclos de 3 meses)</span>
+    <span><b>Foco:</b> competências em automação do SDLC com IA generativa e agentes</span>
+    <span><b>Projeto agregador:</b> painel de repositórios (vencimento de pentest e formulário de risco)</span>
+    <span><b>Dedicação:</b> 6 h/semana protegidas para aprendizado</span>
+  </div>
+</header>
+
+<!-- ================= PARTE 1 ================= -->
+<div class="pagebreak"><span class="tag">Parte 1 de 2</span><h2>Diagnóstico e direção</h2><span class="rule"></span></div>
+
+<div class="grid2">
+  <div class="col">
+    <section class="panel">
+      <h3>Objetivo de carreira para o próximo ciclo</h3>
+      <p class="hint">Inclua seu principal objetivo para o novo ciclo: um reconhecimento, uma nova função ou um desafio.</p>
+      <div class="field big">Em 12 meses, dominar a automação do ciclo de desenvolvimento com IA generativa e agentes: saber projetar, avaliar e operar agentes que escrevem código e testes, com segurança e métricas, e ser reconhecido como referência técnica no tema.</div>
+      <div class="field">O painel de repositórios é o projeto agregador: o campo de treino onde aplico e demonstro cada competência. O sucesso do PDI é medido pelo que eu aprendi e consigo fazer, não pelas funcionalidades do painel em si.</div>
+    </section>
+
+    <section class="panel">
+      <h3>Como você se avalia hoje em relação ao que é esperado de você?</h3>
+      <div class="checks" role="list">
+        <div class="check" role="listitem"><span class="box" aria-hidden="true"></span>Em processo de adaptação ao atual escopo.</div>
+        <div class="check" role="listitem"><span class="box" aria-hidden="true"></span>Domino totalmente meu escopo e tenho alto grau de autonomia.</div>
+        <div class="check on" role="listitem"><span class="box" aria-hidden="true">✓</span>Conduzo bem minhas atividades e preciso de pouco acompanhamento.</div>
+        <div class="check" role="listitem"><span class="box" aria-hidden="true"></span>Sou uma referência dentro da área e exerço papel de influência com pares e líderes.</div>
+      </div>
+      <p class="hint">Perfil hipotético: dev pleno/sênior. Em engenharia está entre o 2º e o 3º nível; em IA aplicada ao SDLC, ainda no 1º.</p>
+    </section>
+
+    <section class="panel">
+      <h3>Comportamentos e entregas que apoiam positivamente minha análise</h3>
+      <div class="fields">
+        <div class="field">Atuo na iniciativa do painel de repositórios, um projeto real onde posso praticar IA aplicada com dados e usuários reais.</div>
+        <div class="field">Escrevo testes automatizados e mantenho pipelines de CI/CD funcionando.</div>
+        <div class="field">Entrego de ponta a ponta (API, front e deploy) com pouca supervisão.</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3 class="warn">Comportamentos e entregas que evidenciam oportunidades de melhoria</h3>
+      <div class="fields">
+        <div class="field">Uso IA de forma reativa: nunca construí um agente nem medi a qualidade da saída de um LLM de forma sistemática.</div>
+        <div class="field">Tendo a focar na entrega e deixar o aprendizado para depois; preciso de tempo protegido e registro do que aprendo.</div>
+        <div class="field">Compartilho pouco o que aprendo e não tenho portfólio público, o que limita minha influência técnica.</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="panel">
+      <h3>Habilidades fundamentais para o objetivo</h3>
+      <p class="hint">Mapeamento das habilidades que levam ao objetivo de carreira.</p>
+      <div class="skills2">
+        <div>
+          <h4>Já existem e precisam ser potencializadas</h4>
+          <div class="field"><ul>
+            <li>Arquitetura de software e design de APIs</li>
+            <li>Testes automatizados (unitários, integração, Playwright)</li>
+            <li>CI/CD (GitHub Actions/GitLab CI), Docker</li>
+            <li>Integração com APIs de repositório e de issue tracker</li>
+            <li>Python ou TypeScript em produção</li>
+          </ul></div>
+        </div>
+        <div>
+          <h4 class="warn">Preciso aprender antes do próximo passo</h4>
+          <div class="field"><ul>
+            <li>Fundamentos de LLM: tool use, saída estruturada, contexto</li>
+            <li>Evals: medir a qualidade de agentes</li>
+            <li>Geração de testes com IA, mutation testing, E2E self-healing</li>
+            <li>Orquestração de agentes (LangGraph, CrewAI) e MCP</li>
+            <li>Segurança de agentes: permissão mínima, prompt injection</li>
+            <li>LLMOps: tracing, custo e latência</li>
+          </ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Qual caminho seguir?</h3>
+      <p class="hint">O modelo 70-20-10. A prática acontece no projeto agregador e em aplicações fora dele, para provar que o aprendizado se transfere.</p>
+      <div class="split">
+        <div class="pct p70"><span class="n">70%</span><span class="l">Experiência no trabalho</span><span class="h">Painel (agregador) e uma aplicação fora dele por trimestre</span></div>
+        <div class="pct p20"><span class="n">20%</span><span class="l">Interações com outras pessoas</span><span class="h">Mentoria, time de pentest, tech leads, comunidade</span></div>
+        <div class="pct p10"><span class="n">10%</span><span class="l">Treinamento formal</span><span class="h">≈ 40 min/semana em cursos e leituras</span></div>
+      </div>
+      <p class="hint">Regra do ciclo: no máximo 3 habilidades em foco a cada 3 meses (ver roadmap).</p>
+    </section>
+
+    <section class="panel">
+      <h3>Projeto agregador: onde cada competência é praticada</h3>
+      <div class="anchor">
+        <div class="field"><b>Agentes e evals</b>Agente que abre o card de execução do pentest, com escopo e contexto</div>
+        <div class="field"><b>Testes com IA</b>Testes gerados e E2E que se ajusta, aplicados ao próprio painel</div>
+        <div class="field"><b>Agentes que codam</b>Issue-to-PR no backlog do painel; agente de escopo do pentest</div>
+      </div>
+      <p class="hint">O painel é o meio, não o fim. Se a prioridade do projeto mudar, as competências continuam sendo praticadas em outro contexto (ver "Transferência" no roadmap).</p>
+    </section>
+  </div>
+</div>
+
+<!-- SWOT -->
+<section class="panel">
+  <h3>Análise SWOT pessoal (hipotética)</h3>
+  <p class="hint">Matriz de um desenvolvedor que busca especialização em automação do SDLC com IA. Ajuste ao seu caso antes da primeira revisão.</p>
+  <div class="axis"><span>Fatores internos</span></div>
+  <div class="swot">
+    <div class="q qS"><h4><span class="k">S</span>Forças</h4><ul>
+      <li>Tem um projeto real (o painel) para praticar com dados e usuários reais</li>
+      <li>Base sólida de engenharia: testes, CI/CD, arquitetura</li>
+      <li>Conhece os repositórios e processos da empresa</li>
+      <li>Hábito de automatizar tarefas repetitivas</li>
+    </ul></div>
+    <div class="q qW"><h4><span class="k">W</span>Fraquezas</h4><ul>
+      <li>Pouca base conceitual em LLMs e nenhuma prática com evals</li>
+      <li>Tende a priorizar a entrega e deixar o estudo para depois</li>
+      <li>Nenhum portfólio público de IA</li>
+      <li>Tempo limitado (trabalho em tempo integral)</li>
+    </ul></div>
+    <div class="q qO"><h4><span class="k">O</span>Oportunidades</h4><ul>
+      <li>Empresas querem agentes no SDLC e faltam pessoas que saibam operar com segurança</li>
+      <li>Poucos profissionais unem qualidade de software e IA</li>
+      <li>Ecossistema maduro: LangGraph, CrewAI, MCP, Playwright</li>
+      <li>Muito conteúdo gratuito e comunidades ativas</li>
+    </ul></div>
+    <div class="q qT"><h4><span class="k">T</span>Ameaças</h4><ul>
+      <li>O projeto agregador pode mudar de prioridade ou escopo</li>
+      <li>A pressão por entrega pode engolir o tempo de aprendizado</li>
+      <li>Commoditização do código "básico" pelas próprias ferramentas de IA</li>
+      <li>Frameworks mudam rápido e o conhecimento específico envelhece</li>
+    </ul></div>
+  </div>
+  <div class="axis"><span>Fatores externos</span></div>
+
+  <h3 style="margin-top:8px">Estratégias cruzadas: da SWOT para ações do PDI</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Cruzamento</th><th>Estratégia</th><th>Ação concreta no PDI</th><th>Quando</th></tr></thead>
+    <tbody>
+      <tr><td><span class="chip c-fo">S × O</span></td><td>Usar o painel como laboratório real</td><td>Cada competência é praticada primeiro no painel, com usuários reais dando feedback</td><td class="qtag">Q1–Q4</td></tr>
+      <tr><td><span class="chip c-fa">S × T</span></td><td>Não depender de um único projeto</td><td>Uma aplicação fora do painel por trimestre (transferência) e versão pública de cada aprendizado</td><td class="qtag">Q1–Q4</td></tr>
+      <tr><td><span class="chip c-fa">S × T</span></td><td>Contra a commoditização: aprender a medir, não só a gerar</td><td>Todo agente que eu construir nasce com suíte de evals; testes gerados só valem se passarem em mutation testing</td><td class="qtag">Q1–Q4</td></tr>
+      <tr><td><span class="chip c-fa">S × T</span></td><td>Contra a obsolescência de frameworks: dominar os conceitos</td><td>Implementar um agente sem framework antes de usar LangGraph e CrewAI</td><td class="qtag">Q1</td></tr>
+      <tr><td><span class="chip c-do">W × O</span></td><td>Proteger o tempo de aprendizado</td><td>6 h/semana fixas e diário de aprendizado; a pressão do projeto não ocupa esse bloco</td><td class="qtag">Contínuo</td></tr>
+      <tr><td><span class="chip c-do">W × O</span></td><td>Suprir a base conceitual com conteúdo curto e dirigido</td><td>Cursos curtos e um livro de AI Engineering no Q1, sempre aplicados no projeto da semana</td><td class="qtag">Q1</td></tr>
+      <tr><td><span class="chip c-da">W × T</span></td><td>Tempo limitado e ecossistema que muda rápido: foco</td><td>1 framework principal (LangGraph) e 1 comparativo (CrewAI); AutoGPT só como estudo de referência</td><td class="qtag">Contínuo</td></tr>
+      <tr><td><span class="chip c-da">W × T</span></td><td>Portfólio que sobrevive a mudanças de projeto</td><td>Um repositório público por trimestre com README técnico e números</td><td class="qtag">Q1–Q4</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ================= PARTE 2 ================= -->
+<div class="pagebreak"><span class="tag">Parte 2 de 2</span><h2>Plano: competências, roadmap e ação</h2><span class="rule"></span></div>
+
+<section class="panel">
+  <h3 class="panel-head">Matriz de competências: onde estou e aonde quero chegar</h3>
+  <div class="legend-lv"><span><b>1</b> conhece o conceito</span><span><b>2</b> aplica com ajuda</span><span><b>3</b> aplica sozinho e mede o resultado</span><span><b>4</b> ensina e define padrão</span></div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th style="width:24%">Competência</th><th>Hoje</th><th>Meta dez/27</th><th style="width:30%">Como demonstro (evidência)</th><th style="width:22%">Onde pratico</th></tr></thead>
+    <tbody>
+      <tr><td>Fundamentos de LLM e agentes</td><td><span class="lv"><i class="on"></i><i></i><i></i><i></i></span><span class="lvtxt">1</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i></i></span><span class="lvtxt">3</span></td><td>Agente feito sem framework, explicado e defendido em revisão técnica</td><td>Agente de cards do painel</td></tr>
+      <tr><td>Avaliação de IA (evals)</td><td><span class="lv"><i class="on"></i><i></i><i></i><i></i></span><span class="lvtxt">1</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i></i></span><span class="lvtxt">3</span></td><td>Suíte de evals no CI em todo agente que eu construir</td><td>Cards, healer, Issue-to-PR</td></tr>
+      <tr><td>Automação de testes com IA</td><td><span class="lv"><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="lvtxt">2</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i class="goal"></i></span><span class="lvtxt">4</span></td><td>Testes gerados com mutation testing e healer E2E em uso; workshop para o time</td><td>Painel e repositório de outro time</td></tr>
+      <tr><td>Agentes que implementam features</td><td><span class="lv"><i class="on"></i><i></i><i></i><i></i></span><span class="lvtxt">1</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i></i></span><span class="lvtxt">3</span></td><td>Issue-to-PR com taxa de aprovação medida; comparativo LangGraph vs. CrewAI</td><td>Backlog do painel e projeto público</td></tr>
+      <tr><td>Segurança de agentes</td><td><span class="lv"><i class="on"></i><i></i><i></i><i></i></span><span class="lvtxt">1</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i></i></span><span class="lvtxt">3</span></td><td>Política de permissões aprovada; suíte de prompt injection</td><td>Agentes do painel</td></tr>
+      <tr><td>LLMOps e arquitetura</td><td><span class="lv"><i class="on"></i><i></i><i></i><i></i></span><span class="lvtxt">1</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i></i></span><span class="lvtxt">3</span></td><td>Tracing, controle de custo e ADRs revisados por um arquiteto</td><td>Painel em produção</td></tr>
+      <tr><td>Influência técnica</td><td><span class="lv"><i class="on"></i><i></i><i></i><i></i></span><span class="lvtxt">1</span></td><td><span class="lv"><i class="goal"></i><i class="goal"></i><i class="goal"></i><i></i></span><span class="lvtxt">3</span></td><td>Tech talk, conteúdo externo e 1 dev mentorado no tema</td><td>Time e comunidade</td></tr>
+    </tbody>
+  </table></div>
+  <p class="hint">Níveis "hoje" são hipotéticos. A avaliação é feita com mentor e gestor na retro de cada trimestre, sempre com evidência.</p>
+</section>
+
+<section class="panel">
+  <h3 class="panel-head">Roadmap de aprendizado 2027, com até 3 habilidades por ciclo</h3>
+  <p class="hint">Cada trimestre tem uma trilha de competências, uma aplicação no painel e uma transferência para fora dele. O critério de saída é a evidência de aprendizado.</p>
+  <div class="timeline">
+    <article class="qcard q1">
+      <header><span class="qq">Q1</span><span class="per">jan – mar 2027</span><span class="th">Fundamentos de LLM e agentes</span></header>
+      <div class="body">
+        <div><h5>Habilidades do ciclo</h5><div class="sk"><span>Tool use e saída estruturada</span><span>Loop de agente sem framework</span><span>Evals</span></div></div>
+        <div><h5>Marcos de aprendizado</h5><ul>
+          <li>Chamar um LLM com ferramentas e schema JSON</li>
+          <li>Agente "na mão": planejar, agir, observar</li>
+          <li>Suíte de evals com 30 casos e LLM como juiz calibrado</li>
+          <li>Casos de prompt injection na suíte</li>
+        </ul></div>
+        <div class="proj"><h5>No painel</h5><p><b>Agente de cards:</b> prepara o card de execução do pentest em modo rascunho.</p></div>
+        <div class="proj"><h5>Transferência</h5><p>Versão pública do agente sobre repositórios de exemplo, com README técnico.</p></div>
+        <div class="exit"><b>Evidência de saída:</b> explico e defendo o agente em revisão técnica; evals no CI; fundamentos e evals no nível 2.</div>
+      </div>
+    </article>
+    <article class="qcard q2">
+      <header><span class="qq">Q2</span><span class="per">abr – jun 2027</span><span class="th">Automação de testes com IA</span></header>
+      <div class="body">
+        <div><h5>Habilidades do ciclo</h5><div class="sk"><span>Geração de testes unitários</span><span>Mutation testing</span><span>E2E self-healing (Playwright)</span></div></div>
+        <div><h5>Marcos de aprendizado</h5><ul>
+          <li>Gerar testes a partir do diff e filtrar por execução</li>
+          <li>Provar valor dos testes com mutation testing</li>
+          <li>Healer de locators com snapshot de acessibilidade</li>
+          <li>Separar mudança de UI de bug real</li>
+        </ul></div>
+        <div class="proj"><h5>No painel</h5><p><b>TestPilot:</b> testes das regras de vencimento e E2E do painel que se repara.</p></div>
+        <div class="proj"><h5>Transferência</h5><p>Aplicar o gerador de testes em um repositório de outro time.</p></div>
+        <div class="exit"><b>Evidência de saída:</b> mutation score de 70% ou mais; healer com 0 falso reparo; tech talk interna; testes com IA no nível 3.</div>
+      </div>
+    </article>
+    <article class="qcard q3">
+      <header><span class="qq">Q3</span><span class="per">jul – set 2027</span><span class="th">Agentes que implementam features</span></header>
+      <div class="body">
+        <div><h5>Habilidades do ciclo</h5><div class="sk"><span>Orquestração multiagente</span><span>Context engineering e MCP</span><span>Segurança de agentes</span></div></div>
+        <div><h5>Marcos de aprendizado</h5><ul>
+          <li>Grafo com estado e human-in-the-loop no LangGraph</li>
+          <li>Mesmo fluxo em CrewAI, com comparativo</li>
+          <li>Servidor MCP e política de permissões</li>
+          <li>Loop com limite de tentativas e escalonamento</li>
+        </ul></div>
+        <div class="proj"><h5>No painel</h5><p><b>Issue-to-PR</b> no backlog do painel e <b>agente de escopo</b> que mostra o que mudou desde o último pentest.</p></div>
+        <div class="proj"><h5>Transferência</h5><p>Issue-to-PR rodando em um projeto pessoal ou open source.</p></div>
+        <div class="exit"><b>Evidência de saída:</b> taxa de PRs aprovados medida em 20 issues; comparativo documentado; agentes que codam no nível 3.</div>
+      </div>
+    </article>
+    <article class="qcard q4">
+      <header><span class="qq">Q4</span><span class="per">out – dez 2027</span><span class="th">LLMOps, arquitetura e influência</span></header>
+      <div class="body">
+        <div><h5>Habilidades do ciclo</h5><div class="sk"><span>LLMOps: tracing, custo e latência</span><span>Arquitetura de plataforma</span><span>Influência e ensino</span></div></div>
+        <div><h5>Marcos de aprendizado</h5><ul>
+          <li>Tracing com Langfuse ou LangSmith</li>
+          <li>Orçamento por execução e alertas</li>
+          <li>ADRs revisados por um arquiteto</li>
+          <li>Workshop para o time e mentoria de 1 dev</li>
+        </ul></div>
+        <div class="proj"><h5>No painel</h5><p><b>Painel em produção:</b> observabilidade, custo e métricas.</p></div>
+        <div class="proj"><h5>Transferência</h5><p>Um dev mentorado aplica um agente com evals em outro projeto.</p></div>
+        <div class="exit"><b>Evidência de saída:</b> média de nível 3 na matriz; conteúdo externo publicado; PDI 2028 definido.</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="grid2">
+  <section class="panel">
+    <h3 class="panel-head">Agentes: o que vou aprender a construir</h3>
+    <p class="hint">Os dois agentes do projeto agregador e o que cada um ensina.</p>
+    <h4 class="sub4">Agente de cards de pentest (Q1): ensina tool use, contexto e evals</h4>
+    <div class="flow">
+      <div class="step rule"><b>1. Regra de prazo</b>Código determinístico calcula o que vence</div><span class="arrow">→</span>
+      <div class="step"><b>2. Contexto</b>Repositório, formulário de risco e último pentest</div><span class="arrow">→</span>
+      <div class="step"><b>3. Card</b>Escopo, mudanças e prioridade</div><span class="arrow">→</span>
+      <div class="step"><b>4. Validação</b>Schema e sem duplicidade</div><span class="arrow">→</span>
+      <div class="step human"><b>5. Time de pentest</b>Recebe, executa ou devolve</div>
+    </div>
+    <p class="loopnote">Lição de design: o prazo é decidido por regra fixa; a IA só reúne contexto e escreve. O formulário de risco segue com o tech lead, via alerta.</p>
+    <h4 class="sub4">Issue-to-PR (Q3): ensina orquestração, sandbox e human-in-the-loop</h4>
+    <div class="flow">
+      <div class="step"><b>1. Analista</b>Issue vira spec com critérios de aceite</div><span class="arrow">→</span>
+      <div class="step"><b>2. Planejador</b>Lista arquivos e mudanças</div><span class="arrow">→</span>
+      <div class="step"><b>3. Desenvolvedor</b>Edita em branch, em sandbox</div><span class="arrow">→</span>
+      <div class="step"><b>4. Testador e revisor</b>Testes, lint e SAST</div><span class="arrow">→</span>
+      <div class="step human"><b>5. Humano</b>Aprova o PR</div>
+    </div>
+    <p class="loopnote">Se os testes ou a revisão falharem, o fluxo volta ao passo 3 com o erro como contexto, no máximo <code>3</code> vezes. Depois disso, escala para humano com um diagnóstico.</p>
+    <dl class="kv">
+      <dt>Frameworks</dt><dd>LangGraph (principal); CrewAI (comparativo por papéis); AutoGPT apenas como estudo de agente autônomo e seus limites</dd>
+      <dt>Ferramentas</dt><dd>Servidores MCP para git, inventário de repositórios, painel e issue tracker</dd>
+      <dt>Guardrails</dt><dd>Permissão mínima, idempotência, nenhum merge automático, limite de custo, log de auditoria e botão de pausa</dd>
+    </dl>
+  </section>
+
+  <section class="panel">
+    <h3 class="panel-head alt">Automação de testes com IA: o que vou aprender a construir</h3>
+    <p class="hint">Fluxos do Q2. Teste gerado só entra na suíte se provar valor.</p>
+    <h4 class="sub4">Testes unitários gerados (regras de vencimento e por PR)</h4>
+    <div class="flow">
+      <div class="step"><b>Diff ou regra</b>Funções alvo</div><span class="arrow">→</span>
+      <div class="step"><b>Gerar</b>LLM propõe casos, inclusive de borda</div><span class="arrow">→</span>
+      <div class="step"><b>Filtrar</b>Descarta o que não compila ou falha</div><span class="arrow">→</span>
+      <div class="step"><b>Provar</b>Mantém só o que mata mutantes</div><span class="arrow">→</span>
+      <div class="step human"><b>Sugerir</b>Commit sugerido no PR</div>
+    </div>
+    <h4 class="sub4">E2E que se ajusta a mudanças na UI</h4>
+    <div class="flow">
+      <div class="step"><b>Falha E2E</b>Playwright no CI</div><span class="arrow">→</span>
+      <div class="step"><b>Classificar</b>Mudança de UI ou bug real?</div><span class="arrow">→</span>
+      <div class="step"><b>Reparar</b>Snapshot de acessibilidade gera um novo locator</div><span class="arrow">→</span>
+      <div class="step human"><b>PR de reparo</b>Após passar 3 vezes seguidas</div>
+    </div>
+    <p class="loopnote">Se a classificação indicar bug real, o teste continua falhando e uma issue é aberta. O healer nunca "conserta" um teste para esconder bug.</p>
+    <dl class="kv">
+      <dt>Stack</dt><dd>Playwright e Playwright MCP; Stryker (JS/TS), mutmut (Python) ou PIT (Java); cobertura diferencial no CI</dd>
+      <dt>O que aprendo</dt><dd>Avaliar se um teste tem valor (mutation score), distinguir regressão de mudança legítima e desenhar automação que não esconde bug</dd>
+    </dl>
+  </section>
+</div>
+
+<section class="panel">
+  <h3>Como vou aprender?</h3>
+  <div class="learn">
+    <div class="l10">
+      <h4>1. Conteúdos: <span class="pc">10%</span></h4>
+      <p class="hint">Treinamentos, cursos, trilhas, livros e outros conteúdos teóricos.</p>
+      <div class="field"><ul>
+        <li>Livro <i>AI Engineering</i> (Chip Huyen): Q1 e Q4</li>
+        <li>Artigo "Building effective agents" (Anthropic): Q1</li>
+        <li>OWASP Top 10 para aplicações com LLM: Q1 e Q3</li>
+        <li>Documentação do Playwright e de mutation testing: Q2</li>
+        <li>Cursos curtos da DeepLearning.AI sobre agentes com LangGraph e CrewAI; especificação do MCP: Q3</li>
+        <li>Papers SWE-bench e SWE-agent, para entender como agentes de código são avaliados: Q3</li>
+      </ul></div>
+    </div>
+    <div class="l20">
+      <h4>2. Pessoas e Redes: <span class="pc">20%</span></h4>
+      <p class="hint">Mentores, autores, especialistas, eventos e grupos relacionados aos temas de interesse.</p>
+      <div class="field"><ul>
+        <li>Mentoria quinzenal de 45 min com engenheiro sênior ou de plataforma</li>
+        <li>Feedback do time de pentest e de tech leads como usuários dos agentes</li>
+        <li>Comunidades LangGraph/CrewAI; 2 meetups ou eventos de IA no ano</li>
+        <li>Grupo de estudo interno "IA no SDLC" (mensal, que eu conduzo a partir do Q2)</li>
+        <li>Mentorar 1 dev no tema no Q4</li>
+      </ul></div>
+    </div>
+    <div class="l70 full">
+      <h4>3. Experiências: <span class="pc">70%</span></h4>
+      <p class="hint">Ações práticas no dia a dia que trazem aprendizado direcionado ao objetivo do PDI.</p>
+      <div class="field"><ul>
+        <li>Aplicar cada trilha no projeto agregador (painel), com usuários reais</li>
+        <li>Uma transferência por trimestre fora do painel, para provar que o aprendizado vale em outro contexto</li>
+        <li>Um repositório público por trimestre, com README técnico e números</li>
+        <li>Diário de aprendizado semanal: o que aprendi, o que errei, o que mudaria</li>
+        <li>Tech talk interna no Q2 e conteúdo externo no Q4</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <h3>Plano de ação</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th style="width:44%">Plano de ação</th><th>Estimativa de conclusão</th><th style="width:36%">Como sei que me desenvolvi?</th></tr></thead>
+    <tbody>
+      <tr><td>Alinhar o PDI com o gestor; fazer a autoavaliação inicial na matriz de competências; reservar 6 h/semana</td><td class="date">15/01/2027</td><td>Matriz com níveis atuais validada pelo gestor e pelo mentor</td></tr>
+      <tr><td>Construir um agente sem framework e a primeira suíte de evals</td><td class="date">15/02/2027</td><td>Consigo explicar cada decisão do agente; evals rodando com 30 casos</td></tr>
+      <tr><td>Agente de cards no painel em modo rascunho, com evals no CI; versão pública</td><td class="date">31/03/2027</td><td>Revisão técnica aprovada; repositório público v1; fundamentos e evals no nível 2</td></tr>
+      <tr><td>Testes gerados com mutation testing no painel e em um repositório de outro time</td><td class="date">15/05/2027</td><td>Mutation score de 70% ou mais nos dois contextos</td></tr>
+      <tr><td>Healer de E2E no CI e tech talk interna</td><td class="date">30/06/2027</td><td>0 falso reparo; tech talk realizada; testes com IA no nível 3</td></tr>
+      <tr><td>Política de permissões de agentes e servidor MCP</td><td class="date">31/07/2027</td><td>Política aprovada por Segurança; teste no CI prova que o agente respeita a política</td></tr>
+      <tr><td>Issue-to-PR no painel e em projeto público; comparativo LangGraph vs. CrewAI</td><td class="date">30/09/2027</td><td>Taxa de PRs aprovados medida; comparativo publicado; agentes que codam no nível 3</td></tr>
+      <tr><td>Observabilidade, custo e ADRs</td><td class="date">15/11/2027</td><td>ADRs revisados por um arquiteto; custo por execução visível</td></tr>
+      <tr><td>Conteúdo externo, workshop para o time e mentoria de 1 dev</td><td class="date">15/12/2027</td><td>Média de nível 3 na matriz; dev mentorado aplicou um agente com evals</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="panel">
+  <h3>Como vou saber se desenvolvi essas habilidades?</h3>
+  <p class="hint">Indicadores de aprendizado, que são o objetivo do PDI. Metas sugeridas, a calibrar na autoavaliação de janeiro.</p>
+  <div class="kpis">
+    <div class="kpi"><span class="v">1 → 3</span><span class="d">nível médio na matriz de competências, avaliado com mentor e gestor</span></div>
+    <div class="kpi"><span class="v">4 + 4</span><span class="d">aplicações no painel e transferências fora dele, uma de cada por trimestre</span></div>
+    <div class="kpi"><span class="v">100%</span><span class="d">dos agentes que eu construir com suíte de evals no CI</span></div>
+    <div class="kpi"><span class="v">3</span><span class="d">ações de ensino: tech talk, conteúdo externo e 1 dev mentorado</span></div>
+  </div>
+  <div class="secondary">
+    <h4>Indicadores do projeto agregador (secundários: mostram que o aprendizado gerou valor)</h4>
+    <div class="minikpis">
+      <span><b>100%</b> dos pentests com card aberto 30 dias antes</span>
+      <span><b>≥ 80%</b> dos cards aceitos sem retrabalho</span>
+      <span><b>0</b> falso reparo no healer</span>
+      <span><b>≥ 30%</b> das issues curadas com PR aprovado</span>
+    </div>
+  </div>
+</section>
+
+<div class="dotted">Além de definir objetivos claros, estruturar e executar planos de ação, um PDI bem-sucedido é acompanhado e revisado constantemente. Revisão mensal de 30 min com o gestor; na retro de cada trimestre, reavaliação da matriz de competências com evidências e escolha das 3 habilidades do próximo ciclo. Se o projeto agregador mudar, as competências continuam: trocamos o lugar onde praticá-las.</div>
+
+<p class="foot">SWOT, autoavaliação e níveis da matriz são hipotéticos. Escopo atual do projeto agregador: a IA abre os cards de execução do pentest; demais pendências são alertas para ação manual; o formulário de risco é preenchido pelo tech lead. Frameworks e ferramentas citados mudam rápido: confirme versões e alternativas no início de cada trimestre.</p>
+
+</div>
+</body>
+</html>
+
+
+
+
+
+
