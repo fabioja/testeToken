@@ -169,6 +169,34 @@
 #
 #
 ##
+## -----------------------------------------------------------------------------------------------------------------------------
+D:
+É uma excelente profissional e uma pessoa admirável. Une domínio técnico, visão clara das prioridades e empatia. Ouve o time antes de decidir, explica suas escolhas e apoia nos desafios, sempre incentivando a autonomia. Mantém a calma sob pressão e cria um ambiente de respeito, em que todos se sentem à vontade para aprender e contribuir. Sua liderança inspira confiança e faz o time crescer.
+
+D:
+É um excelente profissional e um ótimo colega. Tem domínio técnico em backend e entrega soluções bem estruturadas, com atenção à qualidade, ao desempenho e à segurança. Analisa os problemas com cuidado, compartilha conhecimento e está sempre disposto a ajudar. É comprometido, colaborativo e respeitoso, e sua parceria traz confiança ao time e eleva o nível das nossas entregas.
+
+B:
+É um excelente profissional e um ótimo colega. Une domínio técnico em frontend a um profundo conhecimento dos fluxos das nossas aplicações, o que o torna uma referência para o time. Antecipa impactos, esclarece dúvidas de negócio e entrega interfaces bem construídas, com foco no usuário. É colaborativo, comprometido e generoso ao compartilhar o que sabe, o que traz agilidade e segurança às entregas.
+
+G:
+Chegou há pouco tempo e já é uma referência em frontend para o time. Profissional sênior, une profundo conhecimento técnico a uma visão prática para resolver problemas complexos. Adaptou-se rápido, entrega com qualidade e eleva o nível das nossas soluções. Compartilha sua experiência com generosidade, apoia os colegas no dia a dia e contribui muito para a evolução técnica de todos.
+
+R:
+É uma excelente profissional e uma grande parceira do time. Como PA, está sempre atenta às necessidades de todos e pronta para ajudar, com paciência e clareza. Esclarece dúvidas, facilita o alinhamento e atua lado a lado com o time na busca por soluções. Sua dedicação, empatia e colaboração tornam o trabalho mais leve e fluido e contribuem diretamente para a qualidade das entregas.
+
+V:
+Profissional excelente e de muita parceria com o time. Como PM, traz clareza sobre prioridades e objetivos, escuta a equipe e busca o equilíbrio entre as necessidades do negócio e a realidade técnica. Está sempre à disposição para ajudar, remover impedimentos e apoiar as decisões. Sua atenção, empatia e boa comunicação fortalecem a confiança e ajudam o time a entregar com mais valor.
+
+A:
+É um excelente profissional e um grande parceiro do time. Como SME, tem profundo conhecimento do negócio e o compartilha com clareza, paciência e generosidade. Está sempre pronto para esclarecer dúvidas, orientar decisões e apoiar nos cenários mais complexos. Sua atenção aos detalhes e sua disposição em ajudar evitam retrabalho, dão segurança ao time e elevam a qualidade das entregas.
+
+J:
+Profissional excelente e de grande parceria com o time. Em CX, traz a voz do cliente para as discussões e nos ajuda a entender suas reais necessidades. Com empatia, atenção e boa comunicação, transforma feedbacks em melhorias concretas e está sempre à disposição para ajudar. Sua atuação aproxima o time de quem usa nossas soluções e contribui para experiências mais simples e de qualidade.
+
+R:
+É um excelente profissional e um grande parceiro. Desenvolvedor sênior e especialista em IA, mesmo não sendo do nosso time, está sempre disposto a nos ajudar. Compartilha seu conhecimento com clareza e generosidade, orienta nossas decisões técnicas e contribui muito para criarmos soluções inteligentes. Sua colaboração acelera nosso aprendizado e mostra que a parceria vai além das equipes.
+#===============================================================================================================================
 #
 #
 #
