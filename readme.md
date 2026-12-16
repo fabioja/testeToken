@@ -205,6 +205,13 @@ Profissional muito competente e comprometido, é peça importante para o sucesso
 
 J:
 É um excelente desenvolvedor frontend e um colega muito generoso. Mesmo sem atuarmos diretamente juntos, sempre compartilha conhecimento comigo, com clareza, paciência e boa vontade. Domina o que faz, conhece boas práticas e traz pontos de vista que me ajudam a evoluir e a tomar decisões melhores. É uma referência técnica para mim e um exemplo de colaboração que vai além do próprio time.
+
+
+Tab
+É uma excelente profissional e uma grande parceira do time. Como analista de acessibilidade, une conhecimento técnico e empatia para tornar nossas aplicações frontend mais inclusivas. Orienta com clareza e paciência, aponta melhorias de forma construtiva e está sempre pronta para ajudar. Seu trabalho amplia nosso olhar sobre as pessoas usuárias e eleva a qualidade do que entregamos.
+
+JP:
+É um excelente profissional e uma pessoa que admiro muito. Como meu antigo tech lead, teve papel importante no meu desenvolvimento: orientou com paciência, confiou no meu trabalho e me incentivou a buscar autonomia. Une domínio técnico, visão e respeito pelas pessoas. Mesmo não atuando mais como meu líder, segue sendo uma referência, e levo seus ensinamentos para o meu dia a dia.
 #===============================================================================================================================
 #
 #
