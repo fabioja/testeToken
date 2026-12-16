@@ -212,6 +212,10 @@ Tab
 
 JP:
 É um excelente profissional e uma pessoa que admiro muito. Como meu antigo tech lead, teve papel importante no meu desenvolvimento: orientou com paciência, confiou no meu trabalho e me incentivou a buscar autonomia. Une domínio técnico, visão e respeito pelas pessoas. Mesmo não atuando mais como meu líder, segue sendo uma referência, e levo seus ensinamentos para o meu dia a dia.
+
+R:
+
+É um excelente gestor e uma pessoa em quem confio. Lidera com clareza, respeito e proximidade, escuta o time e oferece o apoio necessário para superarmos os desafios. Dá autonomia, reconhece o esforço de cada um e conduz conversas difíceis com equilíbrio e transparência. Sua gestão cria um ambiente de confiança, mantém o time motivado e contribui diretamente para o meu crescimento profissional.
 #===============================================================================================================================
 #
 #
