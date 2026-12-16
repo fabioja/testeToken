@@ -196,6 +196,15 @@ Profissional excelente e de grande parceria com o time. Em CX, traz a voz do cli
 
 R:
 É um excelente profissional e um grande parceiro. Desenvolvedor sênior e especialista em IA, mesmo não sendo do nosso time, está sempre disposto a nos ajudar. Compartilha seu conhecimento com clareza e generosidade, orienta nossas decisões técnicas e contribui muito para criarmos soluções inteligentes. Sua colaboração acelera nosso aprendizado e mostra que a parceria vai além das equipes.
+
+L: 
+É um excelente profissional e um grande parceiro do nosso time. Desenvolvedor backend, cuida com responsabilidade das APIs que consumimos em nossas aplicações e está sempre disponível para esclarecer dúvidas, alinhar mudanças e resolver problemas. Une domínio técnico, atenção e boa comunicação. Sua parceria facilita as integrações e traz mais estabilidade, agilidade e segurança às entregas.
+
+T:
+Profissional muito competente e comprometido, é peça importante para o sucesso das nossas aplicações. No backend, mantém e evolui as APIs que usamos com cuidado e visão técnica. Quando surge uma necessidade ou um imprevisto, responde com agilidade, investiga a causa e busca a melhor solução junto com a gente. É acessível, colaborativo e transparente, o que torna o trabalho entre os times mais simples.
+
+J:
+É um excelente desenvolvedor frontend e um colega muito generoso. Mesmo sem atuarmos diretamente juntos, sempre compartilha conhecimento comigo, com clareza, paciência e boa vontade. Domina o que faz, conhece boas práticas e traz pontos de vista que me ajudam a evoluir e a tomar decisões melhores. É uma referência técnica para mim e um exemplo de colaboração que vai além do próprio time.
 #===============================================================================================================================
 #
 #
